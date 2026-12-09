@@ -259,7 +259,7 @@ EOT
         v.email_configuration == null || (v.email_configuration.reply_to_email_address == null || ((contains([""], v.email_configuration.reply_to_email_address)) || (can(regex("[\\p{L}\\p{M}\\p{S}\\p{N}\\p{P}]+@[\\p{L}\\p{M}\\p{S}\\p{N}\\p{P}]+", v.email_configuration.reply_to_email_address)))))
       )
     ])
-    error_message = "any of: must be one of: ; must satisfy regular expression pattern: [\\p{L}\\p{M}\\p{S}\\p{N}\\p{P}]+@[\\p{L}\\p{M}\\p{S}\\p{N}\\p{P}]+"
+    error_message = "any of: must be one of: \"\"; must satisfy regular expression pattern: [\\p{L}\\p{M}\\p{S}\\p{N}\\p{P}]+@[\\p{L}\\p{M}\\p{S}\\p{N}\\p{P}]+"
   }
   validation {
     condition = alltrue([
